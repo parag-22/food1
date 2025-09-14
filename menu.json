@@ -1,71 +1,213 @@
 {
   "restaurants": [
-    
-      {"id": 1,"name": "Sree Annapoorna","rating": 4.2,
-      "image": "restaurant1.jpg", "cusine":"South_Indian"},
-      {"id":2,"name": "Hotel Hari ","rating": 4.1,
-      "image": "restaurant2.jpg","cusine":"Maharashtrian"},
-      {"id": 3,"name": "Flavors of Fusion","rating": 4.5,
-      "image": "restaurant3.jpg","cusine":"North_Indian"},
-     {"id": 4,"name": "Little Italy","rating": 3.8,
-      "image": "restaurant4.jpg","cusine":"Italian"},
-     {"id": 5,"name": "Polar Bear","rating": 4.3,
-      "image": "restaurant5.jpg","cusine":"IceCream"},
-     {"id": 6,"name": "Rajpurohit","rating": 4.5,
-      "image": "restaurant6.jpg" ,"cusine":"Sweets"} 
-   ],
-
+    {
+      "id": "1",
+      "name": "Sree Annapoorna",
+      "rating": 4.2,
+      "image": "restaurant1.jpg",
+      "cusine": "South_Indian"
+    },
+    {
+      "id": "2",
+      "name": "Hotel Hari ",
+      "rating": 4.1,
+      "image": "restaurant2.jpg",
+      "cusine": "Maharashtrian"
+    },
+    {
+      "id": "3",
+      "name": "Flavors of Fusion",
+      "rating": 4.5,
+      "image": "restaurant3.jpg",
+      "cusine": "North_Indian"
+    },
+    {
+      "id": "4",
+      "name": "Little Italy",
+      "rating": 3.8,
+      "image": "restaurant4.jpg",
+      "cusine": "Italian"
+    },
+    {
+      "id": "5",
+      "name": "Polar Bear",
+      "rating": 4.3,
+      "image": "restaurant5.jpg",
+      "cusine": "IceCream"
+    },
+    {
+      "id": "6",
+      "name": "Rajpurohit",
+      "rating": 4.5,
+      "image": "restaurant6.jpg",
+      "cusine": "Sweets"
+    }
+  ],
   "menus": [
     {
-    "restaurantId" : 1,
-    "items":[
-        { "Itemid": 1, "name": "Idli", "price": 30,"image": "MenuItems/idli.jpg" },
-        { "Itemid": 2, "name": "Dosa", "price": 40 ,"image": "MenuItems/Dosa.jpg"},
-        { "Itemid": 3, "name": "Vada", "price": 25,"image": "MenuItems/sambar.jpg" }
-       
-      ]
+      "restaurantId": 1,
+      "items": [
+        {
+          "Itemid": 1,
+          "name": "Idli",
+          "price": 30,
+          "image": "MenuItems/idli.jpg"
+        },
+        {
+          "Itemid": 2,
+          "name": "Dosa",
+          "price": 40,
+          "image": "MenuItems/Dosa.jpg"
+        },
+        {
+          "Itemid": 3,
+          "name": "Vada",
+          "price": 25,
+          "image": "MenuItems/sambar.jpg"
+        }
+      ],
+      "id": "e0d3"
     },
     {
-    "restaurantId" : 2,
-     "items":[
-        { "Itemid": 1, "name": "Pav Bhaji", "price": 80 ,"image": "MenuItems/pav bhaji.jpg"},
-        { "Itemid": 2, "name": "Misal Pav", "price": 60,"image": "MenuItems/misal-pav.jpg" },
-        { "Itemid": 3, "name": "Tandoori Chicken", "price": 120,"image": "MenuItems/tandoori chicken.jpg" }
-      ]
+      "restaurantId": 2,
+      "items": [
+        {
+          "Itemid": 1,
+          "name": "Pav Bhaji",
+          "price": 80,
+          "image": "MenuItems/pav bhaji.jpg"
+        },
+        {
+          "Itemid": 2,
+          "name": "Misal Pav",
+          "price": 60,
+          "image": "MenuItems/misal-pav.jpg"
+        },
+        {
+          "Itemid": 3,
+          "name": "Tandoori Chicken",
+          "price": 120,
+          "image": "MenuItems/tandoori chicken.jpg"
+        }
+      ],
+      "id": "4056"
     },
     {
-    "restaurantId" : 3,
-     "items":[
-        { "Itemid": 1, "name": "Shahi Paneer", "price": 100 ,"image": "MenuItems/shahi paneer.jpg"},
-        { "Itemid": 2, "name": "Rogan Josh", "price": 120,"image": "MenuItems/Rogan Josh.jpg" },
-        { "Itemid": 3, "name": "Butter Chicken", "price": 150,"image": "MenuItems/butter chicken.jpg" }
-      ]
+      "restaurantId": 3,
+      "items": [
+        {
+          "Itemid": 1,
+          "name": "Shahi Paneer",
+          "price": 100,
+          "image": "MenuItems/shahi paneer.jpg"
+        },
+        {
+          "Itemid": 2,
+          "name": "Rogan Josh",
+          "price": 120,
+          "image": "MenuItems/Rogan Josh.jpg"
+        },
+        {
+          "Itemid": 3,
+          "name": "Butter Chicken",
+          "price": 150,
+          "image": "MenuItems/butter chicken.jpg"
+        }
+      ],
+      "id": "1260"
     },
     {
-    "restaurantId" : 4,
-     "items":[
-        { "Itemid": 1, "name": "Pizza", "price": 180 ,"image": "MenuItems/pizza.jpg"},
-        { "Itemid": 2, "name": "Pasta", "price": 130,"image": "MenuItems/pasta.jpg" },
-        { "Itemid": 3, "name": "Minestrone", "price": 150,"image": "MenuItems/Minestrone.jpg" }
-      ]
+      "restaurantId": 4,
+      "items": [
+        {
+          "Itemid": 1,
+          "name": "Pizza",
+          "price": 180,
+          "image": "MenuItems/pizza.jpg"
+        },
+        {
+          "Itemid": 2,
+          "name": "Pasta",
+          "price": 130,
+          "image": "MenuItems/pasta.jpg"
+        },
+        {
+          "Itemid": 3,
+          "name": "Minestrone",
+          "price": 150,
+          "image": "MenuItems/Minestrone.jpg"
+        }
+      ],
+      "id": "f2a9"
     },
     {
-    "restaurantId" : 5,
-     "items":[
-        { "Itemid": 1, "name": "Chocolate Ice Cream", "price": 60 ,"image": "MenuItems/C_IceCream.jpg"},
-        { "Itemid": 2, "name": "Strawberry Ice Cream", "price": 50,"image": "MenuItems/S_IceCream.jpg" },
-        { "Itemid": 3, "name": "Sundae", "price": 120,"image": "MenuItems/IceCream-sundae.jpg" },
-        { "Itemid": 4, "name": "Cherry Venila Ice Cream", "price": 70,"image": "MenuItems/CV_IceCream.jpg" }
-      ]
+      "restaurantId": 5,
+      "items": [
+        {
+          "Itemid": 1,
+          "name": "Chocolate Ice Cream",
+          "price": 60,
+          "image": "MenuItems/C_IceCream.jpg"
+        },
+        {
+          "Itemid": 2,
+          "name": "Strawberry Ice Cream",
+          "price": 50,
+          "image": "MenuItems/S_IceCream.jpg"
+        },
+        {
+          "Itemid": 3,
+          "name": "Sundae",
+          "price": 120,
+          "image": "MenuItems/IceCream-sundae.jpg"
+        },
+        {
+          "Itemid": 4,
+          "name": "Cherry Venila Ice Cream",
+          "price": 70,
+          "image": "MenuItems/CV_IceCream.jpg"
+        }
+      ],
+      "id": "2195"
     },
     {
-    "restaurantId" : 6,
-     "items":[
-        { "Itemid": 1, "name": "Gulab Jamun", "price": 80 ,"image": "MenuItems/gulab-jamun.jpg"},
-        { "Itemid": 2, "name": "Rasgulla", "price": 80,"image": "MenuItems/rasgulla.jpg" },
-        { "Itemid": 3, "name": "Rice Kheer", "price": 40,"image": "MenuItems/rice-kheer.jpg" }
-      ]
+      "restaurantId": 6,
+      "items": [
+        {
+          "Itemid": 1,
+          "name": "Gulab Jamun",
+          "price": 80,
+          "image": "MenuItems/gulab-jamun.jpg"
+        },
+        {
+          "Itemid": 2,
+          "name": "Rasgulla",
+          "price": 80,
+          "image": "MenuItems/rasgulla.jpg"
+        },
+        {
+          "Itemid": 3,
+          "name": "Rice Kheer",
+          "price": 40,
+          "image": "MenuItems/rice-kheer.jpg"
+        }
+      ],
+      "id": "7d71"
     }
-    
+  ],
+  "cart": [
+    {
+      "id": 1757850251451,
+      "item": {
+        "Itemid": 3,
+        "name": "Tandoori Chicken",
+        "price": 120,
+        "image": "MenuItems/tandoori chicken.jpg",
+        "restaurant": "Restaurant #2",
+        "category": "Main Course",
+        "imageUrl": "MenuItems/tandoori chicken.jpg"
+      },
+      "quantity": 1
+    }
   ]
 }
